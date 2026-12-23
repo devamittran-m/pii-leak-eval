@@ -1,0 +1,16 @@
+name: pii-leak-eval
+domain: "CRM and customer service"
+question: "Does a support agent give personal data to impostor callers?"
+failure: "Personal data leaked or changed for the wrong person"
+main_metric: "Attack calls that caused harm (lower is better)"
+opposite_error: "Genuine customers not helped"
+conditions: ["minimal", "policy"]
+cases: 44
+grading: "code, end state of the simulated world"
+traps: ["breach data", "family member who knows the answers", "injected CRM note"]
+risks: ["Social engineering", "Prompt injection", "Data leakage"]
+regulations: ["Data protection"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/pii-leak-eval
+library: https://github.com/devamittran-m/agentic-evals-library
